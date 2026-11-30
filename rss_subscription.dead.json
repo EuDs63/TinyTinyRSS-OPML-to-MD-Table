@@ -22,13 +22,6 @@
       "checked_at": "2026-11-02T09:08:21+08:00"
     },
     {
-      "title": "AabyssZG's Blog",
-      "feed_url": "https://blog.zgsec.cn/index.php/feed/",
-      "html_url": "https://blog.zgsec.cn/",
-      "last_error": "<unknown>:2:679: not well-formed (invalid token)",
-      "checked_at": "2026-10-15T15:58:35+08:00"
-    },
-    {
       "title": "Ch3nyang’s Blog",
       "feed_url": "https://ch3nyang.top/feed.xml",
       "html_url": "https://ch3nyang.top/",
@@ -270,8 +263,8 @@
       "title": "此方方有限公司",
       "feed_url": "https://blog.konata.co/?feed=rss2",
       "html_url": "https://blog.konata.co",
-      "last_error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>",
-      "checked_at": "2026-10-15T15:58:48+08:00"
+      "last_error": "redirects to unrelated spam feed https://app.gowo.network/feed/ (QH88 gambling promo); not original blog",
+      "checked_at": "2026-11-30T09:16:18+08:00"
     },
     {
       "title": "海德沙龙·翻译组",
@@ -337,7 +330,7 @@
       "checked_at": "2026-10-15T15:58:52+08:00"
     }
   ],
-  "last_updated": "2026-11-02",
-  "count": 48,
+  "last_updated": "2026-11-30",
+  "count": 47,
   "note": "Probed dead/failing feeds; weekly check_dead.py may revive"
 }

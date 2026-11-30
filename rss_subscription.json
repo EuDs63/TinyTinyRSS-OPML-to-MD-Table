@@ -6,6 +6,11 @@
       "html_url": "https://acupofair.github.io/"
     },
     {
+      "title": "AabyssZG's Blog",
+      "feed_url": "https://blog.zgsec.cn/index.php/feed/",
+      "html_url": "https://blog.zgsec.cn/"
+    },
+    {
       "title": "Ash Furrow's Blog",
       "feed_url": "https://ashfurrow.com//feed.xml",
       "html_url": "https://ashfurrow.com"
@@ -646,6 +651,6 @@
       "html_url": "https://innei.in"
     }
   ],
-  "last_updated": "2026-11-02",
-  "count": 129
+  "last_updated": "2026-11-30",
+  "count": 130
 }
