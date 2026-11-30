@@ -39,10 +39,11 @@
    - workflow的触发方式,要添加手动触发，需加上`workflow_dispatch:`
 5. 尝试实现功能4：每次运行时，将自动修改README.md;
    - 先是用正则表达式实现：读取文件内容到一个字符串中，再去匹配`r'## 我的订阅
-**更新时间：2026-11-02**
+**更新时间：2026-11-30**
 | Title | Feed URL | Html URL|
 | --- | --- | --- |
 | A Cup of Air | https://acupofair.github.io/index.xml | https://acupofair.github.io/|
+| AabyssZG's Blog | https://blog.zgsec.cn/index.php/feed/ | https://blog.zgsec.cn/|
 | Ash Furrow's Blog | https://ashfurrow.com//feed.xml | https://ashfurrow.com|
 | Bigbyto | https://wiyi.org/feed.xml | https://wiyi.org/|
 | blog.thea.codes | https://blog.thea.codes/feed.xml | https://blog.thea.codes|
