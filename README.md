@@ -39,7 +39,7 @@
    - workflow的触发方式,要添加手动触发，需加上`workflow_dispatch:`
 5. 尝试实现功能4：每次运行时，将自动修改README.md;
    - 先是用正则表达式实现：读取文件内容到一个字符串中，再去匹配`r'## 我的订阅
-**更新时间：2026-11-30**
+**更新时间：2026-12-09**
 | Title | Feed URL | Html URL|
 | --- | --- | --- |
 | A Cup of Air | https://acupofair.github.io/index.xml | https://acupofair.github.io/|
@@ -106,6 +106,7 @@
 | rxliuli blog | https://blog.rxliuli.com/atom.xml | https://blog.rxliuli.com/|
 | Shaleen Jain | https://shaleenjain.com/atom.xml | https://shaleenjain.com|
 | Skywind Inside | https://www.skywind.me/blog/feed | https://www.skywind.me/blog|
+| Soulogic 灵魂逻辑 | https://soulogic.com/rss | https://soulogic.com|
 | SuikaXhq's Homepage | https://suikaxhq.top/index.xml | https://suikaxhq.top/|
 | Sukka's Blog | https://blog.skk.moe/atom.xml | https://blog.skk.moe/|
 | TARESKY | https://taresky.com/feed.xml | https://taresky.com/|
