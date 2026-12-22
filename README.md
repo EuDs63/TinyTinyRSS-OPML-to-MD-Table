@@ -39,9 +39,10 @@
    - workflow的触发方式,要添加手动触发，需加上`workflow_dispatch:`
 5. 尝试实现功能4：每次运行时，将自动修改README.md;
    - 先是用正则表达式实现：读取文件内容到一个字符串中，再去匹配`r'## 我的订阅
-**更新时间：2026-12-09**
+**更新时间：2026-12-21**
 | Title | Feed URL | Html URL|
 | --- | --- | --- |
+| / Blog - MAKE / MUSIC | http://www.makemusic.sg/blog?format=rss | http://www.makemusic.sg/blog/|
 | A Cup of Air | https://acupofair.github.io/index.xml | https://acupofair.github.io/|
 | AabyssZG's Blog | https://blog.zgsec.cn/index.php/feed/ | https://blog.zgsec.cn/|
 | Ash Furrow's Blog | https://ashfurrow.com//feed.xml | https://ashfurrow.com|
@@ -50,11 +51,13 @@
 | brianmay.com | https://brianmay.com/feed/ | https://brianmay.com/|
 | brr | https://brr.fyi/feed.xml | https://brr.fyi/|
 | ByteByteGo Newsletter | https://blog.bytebytego.com/feed | https://blog.bytebytego.com|
+| Chenyang's blog | http://blog.ch3nyang.top/feed.xml | https://wcy-dt.github.io|
 | Chew’s Everyday Blog | https://excitedspider.github.io/feed.xml | https://excitedspider.github.io/|
 | Chrissy LeMaire's blog on netnerds.net | https://blog.netnerds.net/index.xml | https://blog.netnerds.net/|
 | Cmj's Blog | https://blog.caomingjun.com/atom.xml | https://blog.caomingjun.com/|
 | Design Scenes | https://fenx.work/rss/ | https://fenx.work/|
 | Developer Way: improve your technical skills with in-depth explanations, practical advices and useful tips and tricks. | https://www.developerway.com/rss.xml | https://www.developerway.com|
+| drdr.xp Blog | http://drmingdrmer.github.io/feed.xml | https://drmingdrmer.github.io/|
 | Drew DeVault's blog | https://drewdevault.com/blog/index.xml | https://drewdevault.com|
 | EuDs's Blog | https://ds63.eu.org/index.xml | https://ds63.eu.org/|
 | fatedier blog | https://blog.fatedier.com/index.xml | https://blog.fatedier.com/|
@@ -71,6 +74,7 @@
 | Josh Comeau's blog | https://www.joshwcomeau.com/rss.xml | https://www.joshwcomeau.com/|
 | Julia Evans | https://jvns.ca/atom.xml | http://jvns.ca|
 | Just My Simple Life | https://chils27.wordpress.com/feed/ | https://chils27.wordpress.com|
+| Kaede Akatsuki | http://kaedea.com/atom.xml | https://kaedea.com/|
 | kekxv 技术博客 | https://kekxv.github.io/feed.xml | http://kekxv.github.io/|
 | Kivinsae's Nest | https://www.kivinsae.com/atom.xml | https://www.kivinsae.com/|
 | Kiyan's Blog | https://blog.dotvast.cc/index.xml | https://blog.dotvast.cc/|
@@ -93,6 +97,7 @@
 | Pig Fang | https://blog.gplane.win/atom.xml | https://blog.gplane.win/|
 | piglei | https://www.piglei.com/feeds/latest/ | http://www.zlovezl.cn/|
 | Pine Wu's Blog | https://blog.matsu.io/feed.xml | http://blog.matsu.io|
+| plantegg | https://plantegg.github.io/atom.xml | https://plantegg.github.io/|
 | Plum's Blog | https://plumz.me/feed/ | https://plumz.me/|
 | Plum's Blog | https://plumz.me/feed/rss/ | https://plumz.me/|
 | Pockies | https://pockies.github.io/feed.xml | http://pockies.github.io/|
@@ -105,6 +110,7 @@
 | Richard Stallman's Political Notes | https://stallman.org/rss/rss.xml | https://stallman.org/archives/polnotes.html|
 | rxliuli blog | https://blog.rxliuli.com/atom.xml | https://blog.rxliuli.com/|
 | Shaleen Jain | https://shaleenjain.com/atom.xml | https://shaleenjain.com|
+| ShrekShao | http://shrekshao.github.io/feed.xml | http://shrekshao.github.io/|
 | Skywind Inside | https://www.skywind.me/blog/feed | https://www.skywind.me/blog|
 | Soulogic 灵魂逻辑 | https://soulogic.com/rss | https://soulogic.com|
 | SuikaXhq's Homepage | https://suikaxhq.top/index.xml | https://suikaxhq.top/|
@@ -112,6 +118,7 @@
 | TARESKY | https://taresky.com/feed.xml | https://taresky.com/|
 | TheCollector | https://www.thecollector.com/rss | https://www.thecollector.com|
 | This Cute World | https://thiscute.world/index.xml | https://thiscute.world/|
+| TL;DR | https://mazzzystar.github.io/atom.xml | https://mazzzystar.github.io/|
 | To the Lighthouse | https://owlswims.com/feed/ | https://owlswims.com/|
 | tonsky.me | https://tonsky.me/atom.xml | https://tonsky.me/|
 | Tw93 的博客 | https://tw93.fun/feed.xml | https://tw93.fun|
@@ -139,7 +146,11 @@
 | 兮陌 | https://www.simaek.com/feed/ | https://www.simaek.com/|
 | 初之音 | https://www.himiku.com/feed/ | https://www.himiku.com/|
 | 前端小武的博客 | https://xuexb.com/rss.html | https://xuexb.com|
+| 博客园 - ChokCoco | https://www.cnblogs.com/coco1s/rss | https://www.cnblogs.com/coco1s/rss|
+| 博客园 - marsggbo | https://www.cnblogs.com/marsggbo/rss | https://www.cnblogs.com/marsggbo/rss|
+| 博客园 - nmydt | https://www.cnblogs.com/nmydt/rss | https://www.cnblogs.com/nmydt/rss|
 | 博客园 - 大码王 | https://feed.cnblogs.com/blog/u/601700/rss/ | https://feed.cnblogs.com/blog/u/601700/rss/|
+| 博客园 - 果冻迪迪 | https://www.cnblogs.com/guodongdidi/rss | https://www.cnblogs.com/guodongdidi/rss|
 | 卡瓦邦噶！ | https://www.kawabangga.com/feed | https://www.kawabangga.com|
 | 土豆不好吃 | https://dmesg.app/feed | https://dmesg.app|
 | 奇客Solidot–传递最新科技情报 | https://www.solidot.org/index.rss | https://www.solidot.org|
@@ -152,6 +163,7 @@
 | 川叶 :: 不舍昼夜 | https://blog.lishun.me/feed.xml | https://blog.lishun.me/|
 | 惶心博客 | https://huangxin.dev/atom.xml | https://huangxin.dev/|
 | 我的小米粥分你一半 | https://corvo.myseu.cn/atom.xml | https://corvo.myseu.cn/|
+| 扯氮集 | http://weiwuhui.com/feed | http://weiwuhui.com|
 | 文章 - 硬盘在歌唱 on 硬盘在歌唱 | https://disksing.com/post/index.xml | http://disksing.com/post/|
 | 新世界的大门 | https://blog.xinshijiededa.men/atom.xml | https://blog.xinshijiededa.men/|
 | 木木木木木 | https://immmmm.com/atom.xml | https://immmmm.com/|

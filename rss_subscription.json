@@ -1,6 +1,11 @@
 {
   "data": [
     {
+      "title": "/ Blog - MAKE / MUSIC",
+      "feed_url": "http://www.makemusic.sg/blog?format=rss",
+      "html_url": "http://www.makemusic.sg/blog/"
+    },
+    {
       "title": "A Cup of Air",
       "feed_url": "https://acupofair.github.io/index.xml",
       "html_url": "https://acupofair.github.io/"
@@ -41,6 +46,11 @@
       "html_url": "https://blog.bytebytego.com"
     },
     {
+      "title": "Chenyang's blog",
+      "feed_url": "http://blog.ch3nyang.top/feed.xml",
+      "html_url": "https://wcy-dt.github.io"
+    },
+    {
       "title": "Chew’s Everyday Blog",
       "feed_url": "https://excitedspider.github.io/feed.xml",
       "html_url": "https://excitedspider.github.io/"
@@ -64,6 +74,11 @@
       "title": "Developer Way: improve your technical skills with in-depth explanations, practical advices and useful tips and tricks.",
       "feed_url": "https://www.developerway.com/rss.xml",
       "html_url": "https://www.developerway.com"
+    },
+    {
+      "title": "drdr.xp Blog",
+      "feed_url": "http://drmingdrmer.github.io/feed.xml",
+      "html_url": "https://drmingdrmer.github.io/"
     },
     {
       "title": "Drew DeVault's blog",
@@ -144,6 +159,11 @@
       "title": "Just My Simple Life",
       "feed_url": "https://chils27.wordpress.com/feed/",
       "html_url": "https://chils27.wordpress.com"
+    },
+    {
+      "title": "Kaede Akatsuki",
+      "feed_url": "http://kaedea.com/atom.xml",
+      "html_url": "https://kaedea.com/"
     },
     {
       "title": "kekxv 技术博客",
@@ -256,6 +276,11 @@
       "html_url": "http://blog.matsu.io"
     },
     {
+      "title": "plantegg",
+      "feed_url": "https://plantegg.github.io/atom.xml",
+      "html_url": "https://plantegg.github.io/"
+    },
+    {
       "title": "Plum's Blog",
       "feed_url": "https://plumz.me/feed/",
       "html_url": "https://plumz.me/"
@@ -316,6 +341,11 @@
       "html_url": "https://shaleenjain.com"
     },
     {
+      "title": "ShrekShao",
+      "feed_url": "http://shrekshao.github.io/feed.xml",
+      "html_url": "http://shrekshao.github.io/"
+    },
+    {
       "title": "Skywind Inside",
       "feed_url": "https://www.skywind.me/blog/feed",
       "html_url": "https://www.skywind.me/blog"
@@ -349,6 +379,11 @@
       "title": "This Cute World",
       "feed_url": "https://thiscute.world/index.xml",
       "html_url": "https://thiscute.world/"
+    },
+    {
+      "title": "TL;DR",
+      "feed_url": "https://mazzzystar.github.io/atom.xml",
+      "html_url": "https://mazzzystar.github.io/"
     },
     {
       "title": "To the Lighthouse",
@@ -486,9 +521,29 @@
       "html_url": "https://xuexb.com"
     },
     {
+      "title": "博客园 - ChokCoco",
+      "feed_url": "https://www.cnblogs.com/coco1s/rss",
+      "html_url": "https://www.cnblogs.com/coco1s/rss"
+    },
+    {
+      "title": "博客园 - marsggbo",
+      "feed_url": "https://www.cnblogs.com/marsggbo/rss",
+      "html_url": "https://www.cnblogs.com/marsggbo/rss"
+    },
+    {
+      "title": "博客园 - nmydt",
+      "feed_url": "https://www.cnblogs.com/nmydt/rss",
+      "html_url": "https://www.cnblogs.com/nmydt/rss"
+    },
+    {
       "title": "博客园 - 大码王",
       "feed_url": "https://feed.cnblogs.com/blog/u/601700/rss/",
       "html_url": "https://feed.cnblogs.com/blog/u/601700/rss/"
+    },
+    {
+      "title": "博客园 - 果冻迪迪",
+      "feed_url": "https://www.cnblogs.com/guodongdidi/rss",
+      "html_url": "https://www.cnblogs.com/guodongdidi/rss"
     },
     {
       "title": "卡瓦邦噶！",
@@ -549,6 +604,11 @@
       "title": "我的小米粥分你一半",
       "feed_url": "https://corvo.myseu.cn/atom.xml",
       "html_url": "https://corvo.myseu.cn/"
+    },
+    {
+      "title": "扯氮集",
+      "feed_url": "http://weiwuhui.com/feed",
+      "html_url": "http://weiwuhui.com"
     },
     {
       "title": "文章 - 硬盘在歌唱 on 硬盘在歌唱",
@@ -656,6 +716,6 @@
       "html_url": "https://innei.in"
     }
   ],
-  "last_updated": "2026-12-09",
-  "count": 131
+  "last_updated": "2026-12-21",
+  "count": 143
 }
